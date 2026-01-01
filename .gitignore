@@ -1,0 +1,12 @@
+# Ignorar arquivos de sistema e cache
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Ignorar o Banco de Dados (não queremos subir suas tarefas pessoais)
+*.db
+tarefas.db
+
+# SEGURANÇA MÁXIMA: Ignorar as senhas do Google
+.streamlit/secrets.toml
